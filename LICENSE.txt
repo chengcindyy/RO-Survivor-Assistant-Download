@@ -1,0 +1,15 @@
+1. 本程式僅供作者同意的對象個人使用，著作權屬作者所有。
+2. 未經作者同意，禁止轉傳、公開分享、販售或出租本程式及密鑰。
+3. 禁止破解、反編譯、反向工程、修改本程式，或繞過使用期限與密鑰限制；使用自動化或 AI 工具進行亦同。
+4. 違反者，作者可隨時停用其使用權限。
+5. 本程式依現狀提供，使用風險由使用者自行承擔。
+6. 程式使用的第三方元件依其各自的授權條款，不受第 2、3 條限制；遊戲名稱與資料的權利屬原權利人所有。
+
+1. This software is licensed only to individuals approved by the author, for personal use. All rights reserved.
+2. Redistributing, publicly sharing, selling or renting this software or its license keys without permission is prohibited.
+3. Cracking, decompiling, disassembling, reverse engineering or modifying this software, or bypassing its expiry date or
+   license key checks, is prohibited, whether done by hand or with automated or AI tools.
+4. The author may revoke access at any time in case of violation.
+5. This software is provided "as is", without warranty of any kind. Use it at your own risk.
+6. Third-party components are governed by their own licenses and are not restricted by sections 2 and 3.
+   Game names and data belong to their respective owners.
